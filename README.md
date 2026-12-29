@@ -28,7 +28,7 @@ The velocity $f$ and temperature $\theta$ depend on the position $\eta$ between 
 
 $$f'' = \frac{M^2 (f + 1) + P}{\gamma_1 + 3 \gamma_2 (f')^2}$$
 
-$$\theta'' = -Br \, f' \left( \gamma_1 f' + \gamma_2 (f')^3 \right)$$
+$$\theta'' = -Br \cdot f' \left( \gamma_1 f' + \gamma_2 (f')^3 \right)$$
 
 with the boundary conditions
 
