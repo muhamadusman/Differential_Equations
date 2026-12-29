@@ -108,9 +108,9 @@ To train a more general model, run the solver for many parameter combinations an
 If you use this code in your research, please cite this repository:
 
 ```bibtex
-@software{usmanakbar2024differential,
+@software{akbar2024differential,
   title  = {Differential Equations: Approximating the solution of coupled differential equations with a neural network},
-  author = {Usman Akbar, Muhammad},
+  author = {Akbar, Muhammad Usman},
   year   = {2024},
   url    = {https://github.com/muhamadusman/Differential_Equations}
 }
