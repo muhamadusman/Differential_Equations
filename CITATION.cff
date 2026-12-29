@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite this repository."
+title: "Differential Equations: Approximating the solution of coupled differential equations with a neural network"
+type: software
+authors:
+  - family-names: "Usman Akbar"
+    given-names: "Muhammad"
+date-released: "2024-10-25"
+repository-code: "https://github.com/muhamadusman/Differential_Equations"
